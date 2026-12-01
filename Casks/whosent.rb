@@ -6,25 +6,25 @@ cask "whosent" do
     end
   end
 
-  version "0.6.0"
+  version "0.6.1"
 
   on_macos do
     on_arm do
-      sha256 "ad2b8cff23c073cbc79b5fb8eeb01437dc7ef90889651f6f0effdedbcb9957c8"
+      sha256 "a46d3ecdceff8f8f749cd4b71fbf784be07e3771943a032838b967229a2dde47"
       url "https://github.com/kanywst/whosent/releases/download/v#{version}/whosent-#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "49f1253c5f7f5a80278e054ef4e5044415fb926c4ff5f43eced36397510e83e4"
+      sha256 "8b521e7aa97276ff5be6393f61ce2692337b7a5ac679d62060f54d835979f487"
       url "https://github.com/kanywst/whosent/releases/download/v#{version}/whosent-#{version}-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "d7b18d8756bba125a07cf7f9ce802520b18fb1368e3f49a375e5be6ae5aff613"
+      sha256 "92fac2ecbedef671ab6876aa7eda2ade725d2dd179276ecd6aa333b0163750cc"
       url "https://github.com/kanywst/whosent/releases/download/v#{version}/whosent-#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "97696fd7e809b5e71a9797181f1e59bf1dcfd1670668eb53b3c72ae4acc94ad2"
+      sha256 "c6f429ed896fc6d3fb211785ab2a715c075ee93bc38b30195b7adb9555c0043d"
       url "https://github.com/kanywst/whosent/releases/download/v#{version}/whosent-#{version}-linux-amd64.tar.gz"
     end
   end
