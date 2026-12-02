@@ -8,7 +8,8 @@ What each upstream release actually ships:
 
 | Tool | Platforms | SBOM | Signature |
 | ---- | --------- | ---- | --------- |
-| `y509`, `brtc`, `spiffe-compliance-checker`, `mcp-opa-authz` | macOS, Linux (x86_64 + arm64) | SPDX 2.3, one per archive | `<name>-<version>-checksums.txt.sigstore.json` |
+| `y509`, `brtc`, `mcp-opa-authz` | macOS, Linux (x86_64 + arm64) | SPDX 2.3, one per archive | `<name>-<version>-checksums.txt.sigstore.json` |
+| `spiffe-compliance-checker` | macOS, Linux (x86_64 + arm64) | SPDX 2.3, one per archive | `checksums.txt.sigstore.json` (no name prefix) |
 | `wimsey` | macOS, Linux (x86_64 + arm64) | SPDX 2.3, one per release | one `.sigstore.json` per artifact |
 | `wtfi2` | macOS only (x86_64 + arm64) | CycloneDX XML (`wtfi2.cdx.xml`) | none, `.sha256` files only |
 
@@ -31,6 +32,8 @@ brew install --cask kanywst/tap/y509
 | Name | Description |
 | ---- | ----------- |
 | [`spiffe-compliance-checker`](https://github.com/dyokto/spiffe-compliance-checker) | Static MUST-clause compliance checker for SPIFFE artifacts, citing the spec section behind each failure |
+| [`mcp-opa-authz`](https://github.com/dyokto/mcp-opa-authz) | Answer agent authorization questions with OPA Rego or an AuthZEN PDP |
+| [`wimsey`](https://github.com/dyokto/wimsey) | Issue, verify and inspect WIMSE workload identity credentials |
 | [`wtfi2`](https://github.com/kanywst/wtfi2) | Network-path diagnostic that pinpoints where a Wi-Fi connection dies (macOS only) |
 
 ## Available casks
@@ -38,6 +41,7 @@ brew install --cask kanywst/tap/y509
 | Name | Description |
 | ---- | ----------- |
 | [`y509`](https://github.com/dyokto/y509) | TUI for viewing and analyzing X.509 certificate chains |
+| [`whosent`](https://github.com/dyokto/whosent) | TUI for delegation chains: JWT token exchange (act), Biscuit, UCAN and macaroons |
 | [`brtc`](https://github.com/kanywst/brtc) | Cost calculator for offline password brute-force attacks: time and USD per GPU profile |
 | [`rapg`](https://github.com/kanywst/rapg) | **Disabled** (repository archived on 2026-11-08). Can no longer be installed; existing installs keep working but get no updates |
 
@@ -45,7 +49,7 @@ brew install --cask kanywst/tap/y509
 
 Every tool in the table above except `wtfi2` publishes a checksum file plus a keyless `cosign` signature over it. Verifying the signature and then the digest chains trust from the workflow identity down to the binary.
 
-Each one prefixes it with name and version:
+Most prefix it with name and version (`spiffe-compliance-checker` ships a bare `checksums.txt`; drop the prefix for it):
 
 ```bash
 TAG=v1.2.0
