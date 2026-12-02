@@ -35,6 +35,7 @@ brew install --cask kanywst/tap/y509
 | [`mcp-opa-authz`](https://github.com/dyokto/mcp-opa-authz) | Answer agent authorization questions with OPA Rego or an AuthZEN PDP |
 | [`wimsey`](https://github.com/dyokto/wimsey) | Issue, verify and inspect WIMSE workload identity credentials |
 | [`wtfi2`](https://github.com/kanywst/wtfi2) | Network-path diagnostic that pinpoints where a Wi-Fi connection dies (macOS only) |
+| [`wtfi3`](https://github.com/kanywst/wtfi3) | Visualize who talks to whom on a WiFi network you administer |
 
 ## Available casks
 
@@ -43,6 +44,11 @@ brew install --cask kanywst/tap/y509
 | [`y509`](https://github.com/dyokto/y509) | TUI for viewing and analyzing X.509 certificate chains |
 | [`whosent`](https://github.com/dyokto/whosent) | TUI for delegation chains: JWT token exchange (act), Biscuit, UCAN and macaroons |
 | [`brtc`](https://github.com/kanywst/brtc) | Cost calculator for offline password brute-force attacks: time and USD per GPU profile |
+| [`chonk`](https://github.com/kanywst/chonk) | See what is eating your disk, why it exists, and the right way to get it back |
+| [`howbad`](https://github.com/kanywst/howbad) | If a coding agent on this machine got hijacked, how bad would it be? |
+| [`kwangmyong`](https://github.com/kanywst/kwangmyong) | Find your own identity leaking from git repositories and GitHub |
+| [`prpr`](https://github.com/kanywst/prpr) | Terminal dashboard for the open GitHub pull requests you can see |
+| [`sweep`](https://github.com/kanywst/sweep) | **Deprecated** (2026-11-04, repository archived). Still installs, gets no updates. Find the dev servers you left running and sweep them away |
 | [`rapg`](https://github.com/kanywst/rapg) | **Disabled** (repository archived on 2026-11-08). Can no longer be installed; existing installs keep working but get no updates |
 
 ## Verifying a release
