@@ -30,14 +30,14 @@ brew install --cask kanywst/tap/y509
 
 | Name | Description |
 | ---- | ----------- |
-| [`spiffe-compliance-checker`](https://github.com/kanywst/spiffe-compliance-checker) | Static MUST-clause compliance checker for SPIFFE artifacts, citing the spec section behind each failure |
+| [`spiffe-compliance-checker`](https://github.com/dyokto/spiffe-compliance-checker) | Static MUST-clause compliance checker for SPIFFE artifacts, citing the spec section behind each failure |
 | [`wtfi2`](https://github.com/kanywst/wtfi2) | Network-path diagnostic that pinpoints where a Wi-Fi connection dies (macOS only) |
 
 ## Available casks
 
 | Name | Description |
 | ---- | ----------- |
-| [`y509`](https://github.com/kanywst/y509) | TUI for viewing and analyzing X.509 certificate chains |
+| [`y509`](https://github.com/dyokto/y509) | TUI for viewing and analyzing X.509 certificate chains |
 | [`brtc`](https://github.com/kanywst/brtc) | Cost calculator for offline password brute-force attacks: time and USD per GPU profile |
 | [`rapg`](https://github.com/kanywst/rapg) | **Disabled** (repository archived on 2026-11-08). Can no longer be installed; existing installs keep working but get no updates |
 
@@ -50,14 +50,17 @@ Each one prefixes it with name and version:
 ```bash
 TAG=v1.2.0
 REPO=y509
-gh release download "$TAG" -R "kanywst/$REPO" -p '*-checksums.txt*'
+OWNER=dyokto   # kanywst for brtc
+gh release download "$TAG" -R "$OWNER/$REPO" -p '*-checksums.txt*'
 
 cosign verify-blob \
   --bundle "${REPO}-${TAG#v}-checksums.txt.sigstore.json" \
-  --certificate-identity-regexp "^https://github.com/kanywst/${REPO}/" \
+  --certificate-identity-regexp "^https://github.com/(kanywst|dyokto)/${REPO}/" \
   --certificate-oidc-issuer 'https://token.actions.githubusercontent.com' \
   "${REPO}-${TAG#v}-checksums.txt"
 ```
+
+`y509`, `spiffe-compliance-checker`, `mcp-opa-authz`, `whosent` and `wimsey` moved from `kanywst` to the [`dyokto`](https://github.com/dyokto) org. Releases cut before the move were signed by workflows under `github.com/kanywst/`, later ones by workflows under `github.com/dyokto/`, so the identity regexp accepts both owners. The formulae and casks stay in this tap.
 
 Then check the archive you downloaded against that file with `shasum -a 256 -c`.
 
