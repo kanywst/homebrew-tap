@@ -8,10 +8,13 @@ What each upstream release actually ships:
 
 | Tool | Platforms | SBOM | Signature |
 | ---- | --------- | ---- | --------- |
-| `y509`, `brtc`, `mcp-opa-authz` | macOS, Linux (x86_64 + arm64) | SPDX 2.3, one per archive | `<name>-<version>-checksums.txt.sigstore.json` |
+| `brtc`, `mcp-opa-authz`, `chonk`, `howbad`, `sweep` | macOS, Linux (x86_64 + arm64) | SPDX 2.3, one per archive | `<name>-<version>-checksums.txt.sigstore.json` |
+| `y509`, `whosent`, `prpr` | macOS, Linux, Windows (x86_64 + arm64) | SPDX 2.3, one per archive | `<name>-<version>-checksums.txt.sigstore.json` |
 | `spiffe-compliance-checker` | macOS, Linux (x86_64 + arm64) | SPDX 2.3, one per archive | `checksums.txt.sigstore.json` (no name prefix) |
+| `kwangmyong` | macOS, Linux, Windows (x86_64 + arm64) | SPDX 2.3, one per archive | `checksums.txt.sigstore.json` (no name prefix) |
 | `wimsey` | macOS, Linux (x86_64 + arm64) | SPDX 2.3, one per release | one `.sigstore.json` per artifact |
 | `wtfi2` | macOS only (x86_64 + arm64) | CycloneDX XML (`wtfi2.cdx.xml`) | none, `.sha256` files only |
+| `wtfi3` | built from source on install | none | none |
 
 SBOMs on the GoReleaser side come from [`syft`](https://github.com/anchore/syft), whose default output is SPDX, not CycloneDX. Signatures are keyless [Sigstore `cosign`](https://www.sigstore.dev/) over the checksum file, via GitHub OIDC. cosign 3 replaced the `.sig` + `.pem` pair with a single `.sigstore.json` bundle, so verification takes `--bundle`.
 
@@ -53,15 +56,15 @@ brew install --cask kanywst/tap/y509
 
 ## Verifying a release
 
-Every tool in the table above except `wtfi2` publishes a checksum file plus a keyless `cosign` signature over it. Verifying the signature and then the digest chains trust from the workflow identity down to the binary.
+Every tool in the table above except `wtfi2` and `wtfi3` publishes a checksum file plus a keyless `cosign` signature over it. Verifying the signature and then the digest chains trust from the workflow identity down to the binary.
 
-Most prefix it with name and version; `spiffe-compliance-checker` ships a bare `checksums.txt`:
+Most prefix it with name and version; `spiffe-compliance-checker` and `kwangmyong` ship a bare `checksums.txt`:
 
 ```bash
 TAG=v1.2.0
 REPO=y509
-OWNER=dyokto                            # kanywst for brtc
-SUMS="${REPO}-${TAG#v}-checksums.txt"   # SUMS=checksums.txt for spiffe-compliance-checker
+OWNER=dyokto                            # kanywst for brtc, chonk, howbad, kwangmyong, prpr, sweep
+SUMS="${REPO}-${TAG#v}-checksums.txt"   # SUMS=checksums.txt for spiffe-compliance-checker and kwangmyong
 gh release download "$TAG" -R "$OWNER/$REPO" -p "${SUMS}*"
 
 cosign verify-blob \
