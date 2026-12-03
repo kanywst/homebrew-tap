@@ -6,32 +6,32 @@ cask "mustbreak" do
     end
   end
 
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     on_arm do
-      sha256 "00206f26f3cdc42285abc8a6893e2b853a6a87664ff35be8f40accf4448e4cc5"
-      url "https://github.com/kanywst/mustbreak/releases/download/v#{version}/mustbreak-#{version}-darwin-arm64.tar.gz"
+      sha256 "320f459dda60b8b889603b48dcfd9901a375ea3eb7d39e69849e3b38f1da2fd9"
+      url "https://github.com/dyokto/mustbreak/releases/download/v#{version}/mustbreak-#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "d7834780e62a938cd68de250a37d3dbc8227d2a7d39016e0aa78a3ba6db1d020"
-      url "https://github.com/kanywst/mustbreak/releases/download/v#{version}/mustbreak-#{version}-darwin-amd64.tar.gz"
+      sha256 "cdd5492258edc52fa9e421a280c0c6a8c1105457c5db859944d14661d508cf6f"
+      url "https://github.com/dyokto/mustbreak/releases/download/v#{version}/mustbreak-#{version}-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "33016aa52b53e79f521188dbc24721a6a1dd91849ac73cb44925affdfc6e5516"
-      url "https://github.com/kanywst/mustbreak/releases/download/v#{version}/mustbreak-#{version}-linux-arm64.tar.gz"
+      sha256 "63a5c1b9996cfe00193b8221593856d0f13cd7fe322df533c0e4b5b0ff76a5f2"
+      url "https://github.com/dyokto/mustbreak/releases/download/v#{version}/mustbreak-#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "fb6b8ac32da1747d01cbbb53464a43ed241c17f1e0b3af6c27333a75bb0e8267"
-      url "https://github.com/kanywst/mustbreak/releases/download/v#{version}/mustbreak-#{version}-linux-amd64.tar.gz"
+      sha256 "0efb4257ae3af6727b1015316c595edec1d1b5d615e320d217f67d55ed6994e7"
+      url "https://github.com/dyokto/mustbreak/releases/download/v#{version}/mustbreak-#{version}-linux-amd64.tar.gz"
     end
   end
 
   name "mustbreak"
   desc "Negative tests for OAuth, MCP authorization, ID-JAG and AuthZEN implementations"
-  homepage "https://github.com/kanywst/mustbreak"
+  homepage "https://github.com/dyokto/mustbreak"
 
   livecheck do
     skip "Auto-generated on release."
