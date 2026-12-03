@@ -6,32 +6,32 @@ cask "y509" do
     end
   end
 
-  version "1.17.1"
+  version "1.18.0"
 
   on_macos do
     on_arm do
-      sha256 "e8cb58cf141c9fe323b299ebf3464430df94c7564dd40421644e4cae7e7791ce"
+      sha256 "e94f40a8a0d8868a9bc392b80fb666d6768660a3c9ee5f165a43c07a28bd0a08"
       url "https://github.com/dyokto/y509/releases/download/v#{version}/y509-#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "61845317dc99a06b6a241437bef62be11553f63d3e43da4b861f38b42d1b497b"
+      sha256 "a0f4697401b02c886e0f00ea565f11c59510fd6bf3e7941f8c5694372bf72097"
       url "https://github.com/dyokto/y509/releases/download/v#{version}/y509-#{version}-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "06d853f232d9183f82beebeb88b7d51a7a9ea6b0ce5d0d9684941830ad569ee4"
+      sha256 "bb59466da49723d38e54270e5b33f0e5b7595beb25948dacf5e8ce7eec809420"
       url "https://github.com/dyokto/y509/releases/download/v#{version}/y509-#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "fd11375e66c5cbc40cc097a240b4489f7649419a4cd7f4caf6866519bd5c7079"
+      sha256 "60b589b141c7d68047c314f0e000af089c62970af44104c7657cc266c0d5888b"
       url "https://github.com/dyokto/y509/releases/download/v#{version}/y509-#{version}-linux-amd64.tar.gz"
     end
   end
 
   name "y509"
   desc "Certificate Chain TUI Viewer"
-  homepage "https://github.com/kanywst/y509"
+  homepage "https://github.com/dyokto/y509"
 
   livecheck do
     skip "Auto-generated on release."
