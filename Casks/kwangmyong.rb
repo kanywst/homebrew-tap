@@ -6,25 +6,25 @@ cask "kwangmyong" do
     end
   end
 
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     on_arm do
-      sha256 "b3ed70c23851cf9b268ccf07a7dc9555cc675045334cb55403e8a92d42e4c087"
+      sha256 "cf26f95d7dd0052111d88a7ec677297d702f12b8cf06d1222c8394f8cc87205d"
       url "https://github.com/kanywst/kwangmyong/releases/download/v#{version}/kwangmyong_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f0e2a8325a560a305384e7cf04f34f58d3ab9edd10c297c135a110459fc73958"
+      sha256 "7977d56c12f6f63a9f065a33bbaba202bca70c5ffc6b7bb2b98b22d9f97d1931"
       url "https://github.com/kanywst/kwangmyong/releases/download/v#{version}/kwangmyong_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "e12c60f70e19221a38da54654e61cc67b665712f15be5bcb2c841fc5380cd635"
+      sha256 "24da0de7dc7cf8fc78f1b46e1215218001866810216b7c88e694b8db44c6c339"
       url "https://github.com/kanywst/kwangmyong/releases/download/v#{version}/kwangmyong_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "86d77380bce58af8eaab11380435bf93c67da1605ac299266e6f023632aae028"
+      sha256 "5907458595c30f72864d9ac8cacefdd536fd15fe46bb87a0e9c155a4fc404f59"
       url "https://github.com/kanywst/kwangmyong/releases/download/v#{version}/kwangmyong_#{version}_linux_amd64.tar.gz"
     end
   end
