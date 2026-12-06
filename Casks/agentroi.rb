@@ -6,25 +6,25 @@ cask "agentroi" do
     end
   end
 
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     on_arm do
-      sha256 "39f8aed1f08163b7e46401e743f3ec3d8bf63bb689a86e902eee0f4f9e6871ee"
+      sha256 "4b312e848260f1b2546940ff9fda53b406ae68e9d3bf3a23f4f8f4ecfa8f0b3d"
       url "https://github.com/kanywst/agentroi/releases/download/v#{version}/agentroi_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "6370412457635549d078076a4119efdf1a6a56c216b014ca1c7f26606354d00a"
+      sha256 "b28c628a201bc005715ca7c9cd0d5e6e6159e675e2bde93efa36181c209d9e04"
       url "https://github.com/kanywst/agentroi/releases/download/v#{version}/agentroi_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "bf17bb58717ef01cccff9ff9d5854310e1415585a77131aa59493fac7949dbeb"
+      sha256 "fe5c757ea26be487996b7b66e39f839ef2029f78ecb378606a82a75c36b2cf72"
       url "https://github.com/kanywst/agentroi/releases/download/v#{version}/agentroi_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "58b4f466eb20c315237fea218b7117b7209d1739e6cdb333ae496bd2eae852d2"
+      sha256 "dc8889876279cdc356f551edd3246574dde1f18126f45fd24d1cbe2b9b7f6d5f"
       url "https://github.com/kanywst/agentroi/releases/download/v#{version}/agentroi_#{version}_linux_amd64.tar.gz"
     end
   end
