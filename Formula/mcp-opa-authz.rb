@@ -5,21 +5,21 @@
 class McpOpaAuthz < Formula
   desc "Answer agent authorization questions with OPA Rego or an AuthZEN PDP"
   homepage "https://github.com/dyokto/mcp-opa-authz"
-  version "0.8.0"
+  version "0.8.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dyokto/mcp-opa-authz/releases/download/v0.8.0/mcp-opa-authz-0.8.0-darwin-amd64.tar.gz"
-      sha256 "17eda5d1f474e7677c43fb66361a3c0589dc6a5958e81095e67b84117c6d9944"
+      url "https://github.com/dyokto/mcp-opa-authz/releases/download/v0.8.1/mcp-opa-authz-0.8.1-darwin-amd64.tar.gz"
+      sha256 "ec57818c8678d564b1d356db822da07ab03a70f9b491fde6849371c9ef7ba100"
 
       define_method(:install) do
         bin.install "mcp-opa-authz"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dyokto/mcp-opa-authz/releases/download/v0.8.0/mcp-opa-authz-0.8.0-darwin-arm64.tar.gz"
-      sha256 "bd482dc74f5e4a6fdf15450c2aaabb882d8b80d034e6adbd89fa7aa2b0eb64f3"
+      url "https://github.com/dyokto/mcp-opa-authz/releases/download/v0.8.1/mcp-opa-authz-0.8.1-darwin-arm64.tar.gz"
+      sha256 "ffd31b145360cc7f6219074fa9e8febf3458cefc884574ec7e57f97684d02871"
 
       define_method(:install) do
         bin.install "mcp-opa-authz"
@@ -29,15 +29,15 @@ class McpOpaAuthz < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dyokto/mcp-opa-authz/releases/download/v0.8.0/mcp-opa-authz-0.8.0-linux-amd64.tar.gz"
-      sha256 "bd0c826f282f5a666c1ce0f48312ac506bdf6bf8ec07ba814808cbc6e0d14d8c"
+      url "https://github.com/dyokto/mcp-opa-authz/releases/download/v0.8.1/mcp-opa-authz-0.8.1-linux-amd64.tar.gz"
+      sha256 "169c1164e65a616f006e0e51192b1268113513a8a0010157dff89e564ff04764"
       define_method(:install) do
         bin.install "mcp-opa-authz"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dyokto/mcp-opa-authz/releases/download/v0.8.0/mcp-opa-authz-0.8.0-linux-arm64.tar.gz"
-      sha256 "dcbeb9041e5958723edc0241e4dbd867c210526fd385d08208ca509610afcaca"
+      url "https://github.com/dyokto/mcp-opa-authz/releases/download/v0.8.1/mcp-opa-authz-0.8.1-linux-arm64.tar.gz"
+      sha256 "bc38aca9f07b25e037b470ad2ddf0544407af9d4f9e5a38c6967a36b01d8f073"
       define_method(:install) do
         bin.install "mcp-opa-authz"
       end
