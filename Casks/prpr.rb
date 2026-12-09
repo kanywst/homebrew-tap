@@ -6,25 +6,25 @@ cask "prpr" do
     end
   end
 
-  version "0.7.0"
+  version "0.8.0"
 
   on_macos do
     on_arm do
-      sha256 "a2beba7a045d6a30e831aac69675e1c83fd80de94b6149897c2ea7a879f399f3"
+      sha256 "8ccba6121b507a3a8c83dab0b22b581fe5bc455f53d5689fed415f42e9172bcb"
       url "https://github.com/kanywst/prpr/releases/download/v#{version}/prpr-#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "743c4382d07b7fbc394c8b1706c89dbf71c2ab5138d8735d7a1c896052363874"
+      sha256 "e2a642f3c42b5458e4eaf71513a2c5111a562c3d093e49a89c627614844b383c"
       url "https://github.com/kanywst/prpr/releases/download/v#{version}/prpr-#{version}-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "87e1a686c00def320d7e84df0b1ba2b2773512da6c2510b72211cd6db1e7e9d2"
+      sha256 "b6ed69b5ff7fa3372d5812d3365158b8a604bdb89bea37e848e838fda08a10f3"
       url "https://github.com/kanywst/prpr/releases/download/v#{version}/prpr-#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "2a37c2e7b4eae71c04a0a27d0c3d4a6dde0efaabe1da246e19268e0c5499753b"
+      sha256 "28666ec1bf652d9e0fbf1d32b3d3a63a80d4cd77a1666f6cce0a3cc647f53057"
       url "https://github.com/kanywst/prpr/releases/download/v#{version}/prpr-#{version}-linux-amd64.tar.gz"
     end
   end
