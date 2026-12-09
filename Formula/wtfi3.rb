@@ -1,8 +1,8 @@
 class Wtfi3 < Formula
   desc "Visualize who talks to whom on a WiFi network you administer"
   homepage "https://github.com/kanywst/wtfi3"
-  url "https://github.com/kanywst/wtfi3/archive/refs/tags/v0.9.0.tar.gz"
-  sha256 "11c072d3ba04c1106d7482dbdf5ddd7e0db8a4fd1aa8acd63fdfd6b7bc4f5058"
+  url "https://github.com/kanywst/wtfi3/archive/refs/tags/v0.10.0.tar.gz"
+  sha256 "0b052da49eeb96464f896ed932b8738eda79ea6a6b58b5e1a865dec51f02d19d"
   license "MIT"
   head "https://github.com/kanywst/wtfi3.git", branch: "main"
 
