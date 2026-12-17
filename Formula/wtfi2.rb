@@ -1,25 +1,25 @@
 class Wtfi2 < Formula
   desc "What The F*ck Internet — a live, visual network path diagnostic that pinpoints exactly where your connection dies."
   homepage "https://github.com/kanywst/wtfi2"
-  version "0.11.0"
+  version "0.11.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/kanywst/wtfi2/releases/download/v0.11.0/wtfi2-aarch64-apple-darwin.tar.xz"
-      sha256 "6bb96ca09cb423a5c77e952373f1182e6eaf1fbfee49af9ca86e46a9a6c20204"
+      url "https://github.com/kanywst/wtfi2/releases/download/v0.11.1/wtfi2-aarch64-apple-darwin.tar.xz"
+      sha256 "70c568ef9c78012477b0bd2b836f1cdac402a4f0585c01c25e93026559700936"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/kanywst/wtfi2/releases/download/v0.11.0/wtfi2-x86_64-apple-darwin.tar.xz"
-      sha256 "688536f37a473f5e6253db55bc8a33bc87ecf58356532da3f32b334c7dc12776"
+      url "https://github.com/kanywst/wtfi2/releases/download/v0.11.1/wtfi2-x86_64-apple-darwin.tar.xz"
+      sha256 "38f69453f1ee74658a18813a8bf7f1736c1f4ad4d59f24ca03681caf1b013c6a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/kanywst/wtfi2/releases/download/v0.11.0/wtfi2-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "532a8de124ae62a9a41ab20178371935614dab4d0e287a4bbb0eaf594e5f2a49"
+      url "https://github.com/kanywst/wtfi2/releases/download/v0.11.1/wtfi2-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "a4ac7ca1de13defc6fbb7c4072b818826cdfb78e041f2988cd80b71e1eb3f73c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/kanywst/wtfi2/releases/download/v0.11.0/wtfi2-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "7bc3c4875055deb82ab8cfd5e1ef48ad3545bd44b1964d820127cf3b21272ba1"
+      url "https://github.com/kanywst/wtfi2/releases/download/v0.11.1/wtfi2-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "6a48388962e880d7b94b4ef8f49c79ec3e5b2a83d309a892f1a5b317791e6468"
     end
   end
   license "MIT"
