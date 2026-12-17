@@ -6,32 +6,32 @@ cask "whosent" do
     end
   end
 
-  version "0.6.1"
+  version "0.6.2"
 
   on_macos do
     on_arm do
-      sha256 "a46d3ecdceff8f8f749cd4b71fbf784be07e3771943a032838b967229a2dde47"
-      url "https://github.com/kanywst/whosent/releases/download/v#{version}/whosent-#{version}-darwin-arm64.tar.gz"
+      sha256 "ace0e59b183d35332020760292bcafdff5bb19198f8ae75f50145808fa7a713d"
+      url "https://github.com/dyokto/whosent/releases/download/v#{version}/whosent-#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "8b521e7aa97276ff5be6393f61ce2692337b7a5ac679d62060f54d835979f487"
-      url "https://github.com/kanywst/whosent/releases/download/v#{version}/whosent-#{version}-darwin-amd64.tar.gz"
+      sha256 "4250d4ba7944a2b7dcfd171d1db3c21a46ab5529d24d7688dd28d1e267365111"
+      url "https://github.com/dyokto/whosent/releases/download/v#{version}/whosent-#{version}-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "92fac2ecbedef671ab6876aa7eda2ade725d2dd179276ecd6aa333b0163750cc"
-      url "https://github.com/kanywst/whosent/releases/download/v#{version}/whosent-#{version}-linux-arm64.tar.gz"
+      sha256 "4ae468479389bcd12b432e7fa3f4d799960b5082e7f421b165fc7b0c66e4a352"
+      url "https://github.com/dyokto/whosent/releases/download/v#{version}/whosent-#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "c6f429ed896fc6d3fb211785ab2a715c075ee93bc38b30195b7adb9555c0043d"
-      url "https://github.com/kanywst/whosent/releases/download/v#{version}/whosent-#{version}-linux-amd64.tar.gz"
+      sha256 "b0006cebf7ddcc8a7564dad4d5bca0cf57205ff8a2accf901c5a445ec9f3c321"
+      url "https://github.com/dyokto/whosent/releases/download/v#{version}/whosent-#{version}-linux-amd64.tar.gz"
     end
   end
 
   name "whosent"
   desc "Who sent this agent? A TUI for delegation chains: JWT token exchange (act), Biscuit, UCAN and macaroons"
-  homepage "https://github.com/kanywst/whosent"
+  homepage "https://github.com/dyokto/whosent"
 
   livecheck do
     skip "Auto-generated on release."
