@@ -6,25 +6,25 @@ cask "howbad" do
     end
   end
 
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     on_arm do
-      sha256 "2409c9364ed942c14945bb5914062ef056c91b80da3cb8996275586abb9d7235"
+      sha256 "be6020b9d6c687d4bc76a2f5fbd42a10d358290281f654a9293ea112ab782ce0"
       url "https://github.com/kanywst/howbad/releases/download/v#{version}/howbad-#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "d07abcd989be1affc4e9b48cb68bf7db2810a7ef9bde2fd295f6af6d14bf4c2b"
+      sha256 "2c70132d9bb77995c1dd991e50f457b1c7ff7e2ef9d1659f2479e8b7ac966ba1"
       url "https://github.com/kanywst/howbad/releases/download/v#{version}/howbad-#{version}-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "0f0e2af61f57a0567fbeac27db847fabed2eacb286b386b8658f4db5f7996fc1"
+      sha256 "d379cf110b086e7fca30e38ec195f9a8e2ee5a945bf7524a97d5a75b3cdf62d7"
       url "https://github.com/kanywst/howbad/releases/download/v#{version}/howbad-#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "385c9a79c834e2d85a3211d99e9b6f8ea1329528d36a289acfba6f9fb562ca54"
+      sha256 "faead0737af2b4ef8bc8d01e8c65e5233bcf377162c803c1d4fd385d40a19a92"
       url "https://github.com/kanywst/howbad/releases/download/v#{version}/howbad-#{version}-linux-amd64.tar.gz"
     end
   end
