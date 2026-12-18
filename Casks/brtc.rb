@@ -6,25 +6,25 @@ cask "brtc" do
     end
   end
 
-  version "2.4.2"
+  version "2.4.3"
 
   on_macos do
     on_arm do
-      sha256 "0e73c30468f8e565da8c3c4a1c95c03bc8b9a79eb3d384ae0ac2730c01c97ea3"
+      sha256 "5b1c5b47d94014a8e843bf0a406ab1ea6f13eba5b88144b51c843dba0cbe1124"
       url "https://github.com/kanywst/brtc/releases/download/v#{version}/brtc-#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "6f1dc9a99c562540ff33a6b9cf297b71a4b5befb41bee7b8c8d97b8912785e1d"
+      sha256 "ec9e68f8686c5a86f7045bca715faf4be7fa478919e383928a743bcf8a37f72c"
       url "https://github.com/kanywst/brtc/releases/download/v#{version}/brtc-#{version}-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "cd92a183abde46ace2b5aab537fddac578bc6185763cb33def20018f93622ff4"
+      sha256 "d66c8df2585e1d0fb4dc486ae834cd2dec40fb75bf919238ec71fcb60e0f9e77"
       url "https://github.com/kanywst/brtc/releases/download/v#{version}/brtc-#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "29e3c08428d1cd5b770aeb3e2b0c8474f618a0a0bc2c78ce04c011511d8df77b"
+      sha256 "d742c117f5d97f7fc7874585a991c2e5ef631ff678091ccb9392d77d2177d84c"
       url "https://github.com/kanywst/brtc/releases/download/v#{version}/brtc-#{version}-linux-amd64.tar.gz"
     end
   end
