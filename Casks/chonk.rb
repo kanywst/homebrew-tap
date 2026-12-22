@@ -6,25 +6,25 @@ cask "chonk" do
     end
   end
 
-  version "0.4.1"
+  version "0.5.0"
 
   on_macos do
     on_arm do
-      sha256 "667119b351d20564337eddc20965f93fe411fd6071047d54748c1ba03c025bbf"
+      sha256 "e6444ecb68d5ff40a311a8cea913fbeb4b797f4f8a1ab91fc2979951764f5e47"
       url "https://github.com/kanywst/chonk/releases/download/v#{version}/chonk-#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "834b9b45379f911d3672c28b8c9cdf7c4cbbf0273bb20d8fc14595eafc713472"
+      sha256 "377d65313ad175432ba65a0613d4bf9703fe48d4be80cddac26655dd27493d9a"
       url "https://github.com/kanywst/chonk/releases/download/v#{version}/chonk-#{version}-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "b1861b3837feb1dc6c0cdceac9006b30b5b7a470a023ab3e0b0401fd620a690b"
+      sha256 "8195cbb485686433f75c3cdc75d76630450d4532eb584e08da433ffbc14a83b2"
       url "https://github.com/kanywst/chonk/releases/download/v#{version}/chonk-#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "d06b62c31198930e2e3eebe6249afe58fb16bedfb2e93c02cdf06119720e058f"
+      sha256 "99440e414070ecda155c2bcbde60f7773c23e7d09b552edfb8572ad82d35a5f9"
       url "https://github.com/kanywst/chonk/releases/download/v#{version}/chonk-#{version}-linux-amd64.tar.gz"
     end
   end
