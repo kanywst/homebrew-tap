@@ -6,25 +6,25 @@ cask "laissez" do
     end
   end
 
-  version "0.3.0"
+  version "0.3.1"
 
   on_macos do
     on_arm do
-      sha256 "9da0b97fe2f2aaf36b9f4532b4dd9e1dfa5fda6a81f811a5af351d3ae4d48535"
+      sha256 "c21511663347854a686f2c219b5af08093295201401f4b123b9678753489d022"
       url "https://github.com/dyokto/laissez/releases/download/v#{version}/laissez-#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "0a6f3f7ea9f7c0202c925f544c0594605a1bf95cd0fd1ec476f535f6b6245a72"
+      sha256 "961cba130951a1103f06710897cc717f769d7289970b188e476db21583d5d6e6"
       url "https://github.com/dyokto/laissez/releases/download/v#{version}/laissez-#{version}-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "a954c850343c8cf3954e98013a1a6b55d4f1dc1af17ac0bb2c17c933996d3560"
+      sha256 "860d2c6a8b4990b348095e007e2ebd38ef32533288ba1197bd83824ce6e4d061"
       url "https://github.com/dyokto/laissez/releases/download/v#{version}/laissez-#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "60131b67e949368aa92e605628b98218f6a9291a0c0d4d5354e6eb5aa863fd37"
+      sha256 "a1e511a4051e0b0c93f11ee35e62fec8c69e28e59b3cd20fd6d4a10ca6fae308"
       url "https://github.com/dyokto/laissez/releases/download/v#{version}/laissez-#{version}-linux-amd64.tar.gz"
     end
   end
