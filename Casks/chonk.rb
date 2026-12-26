@@ -37,6 +37,9 @@ cask "chonk" do
     skip "Auto-generated on release."
   end
 
+  # chonk is archived; this is its last release.
+  deprecate! date: "2026-12-27", because: :discontinued
+
   binary "chonk"
 
   # No zap stanza required

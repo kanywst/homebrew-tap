@@ -37,6 +37,9 @@ cask "howbad" do
     skip "Auto-generated on release."
   end
 
+  # howbad is archived; this is its last release.
+  deprecate! date: "2026-12-27", because: :discontinued
+
   binary "howbad"
 
   zap :not_required

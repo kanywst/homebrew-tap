@@ -53,8 +53,8 @@ brew install --cask kanywst/tap/y509
 | [`laissez`](https://github.com/dyokto/laissez) | Egress credential broker for AI agents: short-lived, scoped credentials |
 | [`agentroi`](https://github.com/kanywst/agentroi) | Are your AI coding-agent subscriptions paying off? API-equivalent value of your agent usage vs what you pay |
 | [`brtc`](https://github.com/kanywst/brtc) | **Deprecated** (2026-12-27, repository archived). Still installs, gets no updates. Cost calculator for offline password brute-force attacks: time and USD per GPU profile |
-| [`chonk`](https://github.com/kanywst/chonk) | See what is eating your disk, why it exists, and the right way to get it back |
-| [`howbad`](https://github.com/kanywst/howbad) | If a coding agent on this machine got hijacked, how bad would it be? |
+| [`chonk`](https://github.com/kanywst/chonk) | **Deprecated** (2026-12-27, repository archived). Still installs, gets no updates. See what is eating your disk, why it exists, and the right way to get it back |
+| [`howbad`](https://github.com/kanywst/howbad) | **Deprecated** (2026-12-27, repository archived). Still installs, gets no updates. If a coding agent on this machine got hijacked, how bad would it be? |
 | [`kwangmyong`](https://github.com/kanywst/kwangmyong) | Find your own identity leaking from git repositories and GitHub |
 | [`onyou`](https://github.com/kanywst/onyou) | Shows which spec-driven work (AI-DLC, OpenSpec, Spec Kit) is waiting for you |
 | [`prpr`](https://github.com/kanywst/prpr) | Terminal dashboard for the open GitHub pull requests you can see |
