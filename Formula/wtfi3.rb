@@ -6,6 +6,9 @@ class Wtfi3 < Formula
   license "MIT"
   head "https://github.com/kanywst/wtfi3.git", branch: "main"
 
+  # wtfi3 is archived; v0.11.0 is its last release.
+  deprecate! date: "2026-12-27", because: :repo_archived
+
   depends_on "go" => :build
   on_linux do
     depends_on "libpcap"

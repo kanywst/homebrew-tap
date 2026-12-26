@@ -37,6 +37,9 @@ cask "whosent" do
     skip "Auto-generated on release."
   end
 
+  # whosent is archived; this is its last release.
+  deprecate! date: "2026-12-27", because: :discontinued
+
   binary "whosent"
   manpage "man/man1/whosent.1"
   bash_completion "completions/whosent.bash"

@@ -37,6 +37,9 @@ cask "brtc" do
     skip "Auto-generated on release."
   end
 
+  # brtc is archived; this is its last release.
+  deprecate! date: "2026-12-27", because: :discontinued
+
   binary "brtc"
 
   zap :not_required

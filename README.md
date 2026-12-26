@@ -40,19 +40,19 @@ brew install --cask kanywst/tap/y509
 | [`opa-authzen-plugin`](https://github.com/dyokto/opa-authzen-plugin) | OPA extended with the OpenID AuthZEN Authorization API 1.0 |
 | [`wimsey`](https://github.com/dyokto/wimsey) | Issue, verify and inspect WIMSE workload identity credentials |
 | [`wtfi2`](https://github.com/kanywst/wtfi2) | Network-path diagnostic that pinpoints where a Wi-Fi connection dies (macOS only) |
-| [`wtfi3`](https://github.com/kanywst/wtfi3) | Visualize who talks to whom on a WiFi network you administer. Builds from the source tarball, and the formula is bumped by hand rather than by a release pipeline; no SBOM or signature |
+| [`wtfi3`](https://github.com/kanywst/wtfi3) | **Deprecated** (2026-12-27, repository archived). Still installs, gets no updates. Visualize who talks to whom on a WiFi network you administer. Builds from the source tarball, and the formula is bumped by hand rather than by a release pipeline; no SBOM or signature |
 
 ## Available casks
 
 | Name | Description |
 | ---- | ----------- |
 | [`y509`](https://github.com/dyokto/y509) | TUI for viewing and analyzing X.509 certificate chains |
-| [`whosent`](https://github.com/dyokto/whosent) | TUI for delegation chains: JWT token exchange (act), Biscuit, UCAN and macaroons |
+| [`whosent`](https://github.com/dyokto/whosent) | **Deprecated** (2026-12-27, repository archived). Still installs, gets no updates. TUI for delegation chains: JWT token exchange (act), Biscuit, UCAN and macaroons |
 | [`mustbreak`](https://github.com/dyokto/mustbreak) | Negative tests for OAuth, MCP authorization, ID-JAG and AuthZEN implementations |
 | [`saysno`](https://github.com/dyokto/saysno) | Explains why AWS or Entra refused a federated OIDC token, check by check |
 | [`laissez`](https://github.com/dyokto/laissez) | Egress credential broker for AI agents: short-lived, scoped credentials |
 | [`agentroi`](https://github.com/kanywst/agentroi) | Are your AI coding-agent subscriptions paying off? API-equivalent value of your agent usage vs what you pay |
-| [`brtc`](https://github.com/kanywst/brtc) | Cost calculator for offline password brute-force attacks: time and USD per GPU profile |
+| [`brtc`](https://github.com/kanywst/brtc) | **Deprecated** (2026-12-27, repository archived). Still installs, gets no updates. Cost calculator for offline password brute-force attacks: time and USD per GPU profile |
 | [`chonk`](https://github.com/kanywst/chonk) | See what is eating your disk, why it exists, and the right way to get it back |
 | [`howbad`](https://github.com/kanywst/howbad) | If a coding agent on this machine got hijacked, how bad would it be? |
 | [`kwangmyong`](https://github.com/kanywst/kwangmyong) | Find your own identity leaking from git repositories and GitHub |
