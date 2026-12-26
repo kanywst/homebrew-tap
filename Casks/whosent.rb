@@ -6,25 +6,25 @@ cask "whosent" do
     end
   end
 
-  version "0.7.0"
+  version "0.7.1"
 
   on_macos do
     on_arm do
-      sha256 "ea99deac68790b137d58346bd4fa6fd2e1ee29f691fd9553367947596e6c0f4b"
+      sha256 "f127f791a316fb9746e3440b4475565dfee42bb54379b5e6c5b53767bd223d07"
       url "https://github.com/dyokto/whosent/releases/download/v#{version}/whosent-#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "59203713ed80affd38802a1bebdd3a74dd203d960feb19018d800c8c8a03a8ad"
+      sha256 "e7b7f415b76a55191abdc17a6ce47e1d1638a7ff50a74998f8c950a92e56446e"
       url "https://github.com/dyokto/whosent/releases/download/v#{version}/whosent-#{version}-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "7da5291cba1ccc0768d4298ee0e3d74ca54a7461b1098e0483627be0303d83b1"
+      sha256 "326ef2f7a444aa62120223afb5a161fd2b69c577bd8108ff05b34df031f2d368"
       url "https://github.com/dyokto/whosent/releases/download/v#{version}/whosent-#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "5e3b17a8c9977cd1a6fa83de40e9feee041da2cb73f644e07ccb908500689726"
+      sha256 "038131cc58b4eca92c0b79f97a2f56ab28c21b4b993d2804734f3ab3c3509143"
       url "https://github.com/dyokto/whosent/releases/download/v#{version}/whosent-#{version}-linux-amd64.tar.gz"
     end
   end
