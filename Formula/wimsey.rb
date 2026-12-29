@@ -9,23 +9,23 @@ class Wimsey < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/dyokto/wimsey/releases/download/v0.10.2/wimsey-v0.10.2-aarch64-apple-darwin.tar.gz"
-      sha256 "15b5c0f89c9bf8e3414014268735edaf643c4103b6f2cf95eaa5dbb2c8b306b4"
+      url "https://github.com/dyokto/wimsey/releases/download/v0.11.0/wimsey-v0.11.0-aarch64-apple-darwin.tar.gz"
+      sha256 "c425faf5c39f0339929eb32f64aad92a471aa940de0d89fcda2647c25953f8b3"
     end
     on_intel do
-      url "https://github.com/dyokto/wimsey/releases/download/v0.10.2/wimsey-v0.10.2-x86_64-apple-darwin.tar.gz"
-      sha256 "795ef667763e395bffc3ffa8a91bd20742ea11ae8b57b332a250226bafc18d76"
+      url "https://github.com/dyokto/wimsey/releases/download/v0.11.0/wimsey-v0.11.0-x86_64-apple-darwin.tar.gz"
+      sha256 "4298582e081879e5173203e7b5bf0820c9d92b0c2d265c285cd38c2b7f1e7211"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dyokto/wimsey/releases/download/v0.10.2/wimsey-v0.10.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e02bd76324428a39b442a7ae7e34004ee9cd9c11098063eee46355f526facabb"
+      url "https://github.com/dyokto/wimsey/releases/download/v0.11.0/wimsey-v0.11.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "90b967bc393840bc9d92fdefd2ccd2f5acba410e9bb97d636d494cd938193300"
     end
     on_intel do
-      url "https://github.com/dyokto/wimsey/releases/download/v0.10.2/wimsey-v0.10.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6ee9e3a8853502f26fae06d577c970a6982692a2a90f100cf53df9710c4c9911"
+      url "https://github.com/dyokto/wimsey/releases/download/v0.11.0/wimsey-v0.11.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "372a554fd08842e96c1f94c8ddd991d032d72c1de77d648303adb8801891cff1"
     end
   end
 
