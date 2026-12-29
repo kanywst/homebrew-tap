@@ -6,25 +6,25 @@ cask "saysno" do
     end
   end
 
-  version "1.0.0"
+  version "1.0.1"
 
   on_macos do
     on_arm do
-      sha256 "956e9fd96a05579c1215746fccedb9fb9493874fc2f51290b8d33c4c24fcae22"
+      sha256 "cbbef80563f8b8bf77ebdc39543d37a5d2a66be0a804d4ab32796aed35ef7923"
       url "https://github.com/dyokto/saysno/releases/download/v#{version}/saysno-#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "c0ab8f2664645a080c2d8da7de637e4442105b6b447b55518e608a8e384f781b"
+      sha256 "7d47f60728466ee49dc3e24878f2492ceb3701be7507c9e72bb03aaa2c337d3c"
       url "https://github.com/dyokto/saysno/releases/download/v#{version}/saysno-#{version}-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "fe1c30ef0424c333a90d2e1b3e1ae5ce0606c1887249ba39358e1bacd0aa1811"
+      sha256 "0ccde59cdbeb8a318e1f0ed48f21e8b43eb82010d9459e864692bcc5080d1b52"
       url "https://github.com/dyokto/saysno/releases/download/v#{version}/saysno-#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "f0397b3bc44149612383b67cfd3ad05d1e5511071413ac284064786794bb2e04"
+      sha256 "cf5ad6aa54224592ed257096b84775526bfe9f55cb223dce5e71bd960c3315f2"
       url "https://github.com/dyokto/saysno/releases/download/v#{version}/saysno-#{version}-linux-amd64.tar.gz"
     end
   end
