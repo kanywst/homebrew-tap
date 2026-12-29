@@ -66,7 +66,7 @@ For `wtfi2`, use `gh attestation verify <file> --repo kanywst/wtfi2`.
 
 ## Updates
 
-Each project's release workflow generates its file in `Formula/` or `Casks/` and commits it here when a `v*` tag is pushed, so a version bump made by hand is overwritten. The workflows use a fine-grained token with `contents: write` on this repository only. `wtfi3` has no such workflow.
+Each project's release workflow generates its file in `Formula/` or `Casks/` and commits it here when a `v*` tag is pushed, so a version bump made by hand is overwritten. The workflows use a fine-grained token with `contents: write` on this repository only. `wtfi3` has no such workflow, and `Formula/opa-authzen-plugin.rb` is still the hand-written one for v0.13.0.
 
 ## License
 
