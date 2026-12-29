@@ -6,25 +6,25 @@ cask "onyou" do
     end
   end
 
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     on_arm do
-      sha256 "b037a6e7ba64e6dc3d9da643e6116f10a1b15a52f76862636399433edc7cd855"
+      sha256 "ee84b9c5ce361893da0664b757496c9950d12a1c4ff0137e140b0a6a849f0c34"
       url "https://github.com/kanywst/onyou/releases/download/v#{version}/onyou-#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "11e383c1f432628c2628edab41d50234b74cf4a70930a4417aa515513661a7c0"
+      sha256 "89553d821893bd5046eff0806fa82ec3804356cc8ee36d6f6d1ccf6feea7e90f"
       url "https://github.com/kanywst/onyou/releases/download/v#{version}/onyou-#{version}-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "2f153fd352ec0eff662d311e48ff5ffda1c56ecd6b92d93aa145ac5c9d1d57cd"
+      sha256 "fa83a636b498c9eaee58a26b5ef426eedc481567f6fdf02620e06303acee5095"
       url "https://github.com/kanywst/onyou/releases/download/v#{version}/onyou-#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "0576225b074f13e191dd68c52f5811f4594cf5336c1d08e6ee11eda24f5c0ade"
+      sha256 "1781c4f76a202d930893cf364a10574513cc0918659f3121d24d66a83b8f9b32"
       url "https://github.com/kanywst/onyou/releases/download/v#{version}/onyou-#{version}-linux-amd64.tar.gz"
     end
   end
