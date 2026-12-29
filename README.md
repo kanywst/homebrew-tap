@@ -31,7 +31,7 @@ brew install kanywst/tap/prpr
 | [`sweep`](https://github.com/kanywst/sweep) | **Deprecated** (2026-11-04, repository archived). Still installs, gets no updates. Find the dev servers you left running and sweep them away |
 | [`rapg`](https://github.com/kanywst/rapg) | **Disabled** (repository archived on 2026-11-08). Can no longer be installed; existing installs keep working but get no updates |
 
-`wtfi3` is built from source. Everything else installs a binary for macOS or Linux, on x86_64 or arm64.
+`wtfi3` is built from source. Everything else, except `rapg`, installs a binary for macOS or Linux, on x86_64 or arm64.
 
 ## Verifying a release
 
@@ -49,7 +49,7 @@ The `.sigstore.json` files are keyless [cosign](https://www.sigstore.dev/) signa
 ```bash
 TAG=v1.20.0
 REPO=y509
-OWNER=dyokto
+OWNER=dyokto   # or kanywst, see the links in the table above
 SUMS="${REPO}-${TAG#v}-checksums.txt"   # the file from the table
 gh release download "$TAG" -R "$OWNER/$REPO" -p "${SUMS}*"
 
