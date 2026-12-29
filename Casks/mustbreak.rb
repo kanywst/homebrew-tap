@@ -6,25 +6,25 @@ cask "mustbreak" do
     end
   end
 
-  version "0.2.2"
+  version "0.3.0"
 
   on_macos do
     on_arm do
-      sha256 "85cafb43e901a07ff54efc97693f8f32e03aa78cb0c3d381300e43f654e15afb"
+      sha256 "6310f5ad4214e6f9be5dd529e2d44cddc4b5c7c5fa0021505364a53148fa7219"
       url "https://github.com/dyokto/mustbreak/releases/download/v#{version}/mustbreak-#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "28af9a34f1e30ce8cf317a0965ecb1a579a969ee628ad951df84c15b7b5d7a40"
+      sha256 "6fd4b60eda9dbd1be9b0ab377140a97a8f525af791b41ed76c4acd8fe3c6c88a"
       url "https://github.com/dyokto/mustbreak/releases/download/v#{version}/mustbreak-#{version}-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "be139e5e7a596f826a9ec1b7bb954bdba5413b4c08624ff3100d78e00a32d88e"
+      sha256 "943c01b223b566fb32116547dcf0b2b2283aa064026eeda7005acee547eee70e"
       url "https://github.com/dyokto/mustbreak/releases/download/v#{version}/mustbreak-#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "949078d2663dde0bb44beada720477e3cdc809b6921415d7f7392b25e4e1b91d"
+      sha256 "a94c49fe5d71d19af398ae4a91c8151be9987b813cc391f3a37468bb3508fd15"
       url "https://github.com/dyokto/mustbreak/releases/download/v#{version}/mustbreak-#{version}-linux-amd64.tar.gz"
     end
   end
