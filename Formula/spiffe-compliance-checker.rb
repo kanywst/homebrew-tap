@@ -5,21 +5,21 @@
 class SpiffeComplianceChecker < Formula
   desc "Static MUST-clause compliance checker for SPIFFE artifacts"
   homepage "https://github.com/dyokto/spiffe-compliance-checker"
-  version "0.8.1"
+  version "0.9.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dyokto/spiffe-compliance-checker/releases/download/v0.8.1/spiffe-compliance-checker_0.8.1_darwin_amd64.tar.gz"
-      sha256 "4b6655a39692aa3c9be647f0d42dccf5bc098e038d7b8c2d6d9b5c6ce16065c0"
+      url "https://github.com/dyokto/spiffe-compliance-checker/releases/download/v0.9.0/spiffe-compliance-checker_0.9.0_darwin_amd64.tar.gz"
+      sha256 "16a7375a171635e70695ed243a50e5059634f987dd36e2f8b52761e2f341727c"
 
       define_method(:install) do
         bin.install "scc"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dyokto/spiffe-compliance-checker/releases/download/v0.8.1/spiffe-compliance-checker_0.8.1_darwin_arm64.tar.gz"
-      sha256 "751d06b790ee596a7181bcf11e0f054206ea372b7efa39438a37b6ee29dd306c"
+      url "https://github.com/dyokto/spiffe-compliance-checker/releases/download/v0.9.0/spiffe-compliance-checker_0.9.0_darwin_arm64.tar.gz"
+      sha256 "a700f28a473cf81d0276b93d6f2501db08f9eb4aaae9b0ce8a7fa5ec628e0fcb"
 
       define_method(:install) do
         bin.install "scc"
@@ -29,15 +29,15 @@ class SpiffeComplianceChecker < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dyokto/spiffe-compliance-checker/releases/download/v0.8.1/spiffe-compliance-checker_0.8.1_linux_amd64.tar.gz"
-      sha256 "0ca3ac0abef7863aaeecf2e241730c4c9c3a4f3d0b8ec935e9acc772f9be14d9"
+      url "https://github.com/dyokto/spiffe-compliance-checker/releases/download/v0.9.0/spiffe-compliance-checker_0.9.0_linux_amd64.tar.gz"
+      sha256 "913027c0f9360734a10cf9c4cd4073446816bb7add4a15f09308ad534ed81d63"
       define_method(:install) do
         bin.install "scc"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dyokto/spiffe-compliance-checker/releases/download/v0.8.1/spiffe-compliance-checker_0.8.1_linux_arm64.tar.gz"
-      sha256 "7be302b69c6c0419c2ec657806803cd8c9eaa82104e5e6fcef6eedb3cf171cee"
+      url "https://github.com/dyokto/spiffe-compliance-checker/releases/download/v0.9.0/spiffe-compliance-checker_0.9.0_linux_arm64.tar.gz"
+      sha256 "2f09e8db4792dc7a566791f69035104b2e4e6573f05e10cdb6fa61323cb86150"
       define_method(:install) do
         bin.install "scc"
       end
