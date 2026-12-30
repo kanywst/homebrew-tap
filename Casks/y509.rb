@@ -6,25 +6,25 @@ cask "y509" do
     end
   end
 
-  version "1.20.0"
+  version "1.21.0"
 
   on_macos do
     on_arm do
-      sha256 "d6b060428e09aa778dbd573c4b172faa8fc722f71740f7a6710f5a83f93632d9"
+      sha256 "51f7ff3b2ac206a4e42c360b4459585cd2f9d4fc7872f57b5bc99b92c2d7f770"
       url "https://github.com/dyokto/y509/releases/download/v#{version}/y509-#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "fb502a7f5a010f2bd0ba0c90cf5981ee77e0991ad41a436734c28d143c302e74"
+      sha256 "37eaf3f1a81950abccccb52e36e19bf5f8234268a72c86d3b1eb72825d2b3dab"
       url "https://github.com/dyokto/y509/releases/download/v#{version}/y509-#{version}-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "dafe76e33e36ecc394da6c2c97c76019ac0e4138f522c9eeb7ee83490cff588e"
+      sha256 "f6d09e6709e66fd6a92377c3c891fb609e323a72314b66db3945480f1b370b96"
       url "https://github.com/dyokto/y509/releases/download/v#{version}/y509-#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "8772e5facc9f86ace63f6a19b0fc3cffdc251ab74a7e1a4b470f2dcfa94fa4ae"
+      sha256 "5c9f1c8a56d25f2e0592b6f88493aa2e46efd56c2f1e87aa5a3ee066bddf4376"
       url "https://github.com/dyokto/y509/releases/download/v#{version}/y509-#{version}-linux-amd64.tar.gz"
     end
   end
