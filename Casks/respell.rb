@@ -6,25 +6,25 @@ cask "respell" do
     end
   end
 
-  version "0.1.1"
+  version "0.2.0"
 
   on_macos do
     on_arm do
-      sha256 "97b9ffe3a6c7734fa6fcb84cc09291438c2a7a67e0838788e362cab82c675299"
+      sha256 "a66bc7ac78131c8710c1c138102853b4f479e8608f83c180b0cbd9333e24fd56"
       url "https://github.com/dyokto/respell/releases/download/v#{version}/respell-#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "853c544223254f2292ea3ea6e5b78240b4e39ae8dd81d1ed91a86a2179473ccc"
+      sha256 "b0f44ff01234003258df9e33179b3eba5cebff2e40117e5eb04e8bbe56ef612c"
       url "https://github.com/dyokto/respell/releases/download/v#{version}/respell-#{version}-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "4a7ee1edec1248fe4b12d363cedddf66d4ab96399a70ac03436deba23e811bd6"
+      sha256 "7c95c45c8dd819f2056c83ce09d95c263bc2dec6aa283318b7bdac1256f052e9"
       url "https://github.com/dyokto/respell/releases/download/v#{version}/respell-#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "d84de776992d72b2b693b49c0e724fd972f2091f5c73b0611d22f56b75fa6f6e"
+      sha256 "26a43792a30348d244027e91d3511ce8c5ecb030c2f333c48fbec962e92b860a"
       url "https://github.com/dyokto/respell/releases/download/v#{version}/respell-#{version}-linux-amd64.tar.gz"
     end
   end
