@@ -26,7 +26,7 @@ brew install kanywst/tap/prpr
 | [`chonk`](https://github.com/kanywst/chonk) | **Deprecated** (2026-12-27, repository archived). Still installs, gets no updates. See what is eating your disk, why it exists, and the right way to get it back |
 | [`howbad`](https://github.com/kanywst/howbad) | **Deprecated** (2026-12-27, repository archived). Still installs, gets no updates. If a coding agent on this machine got hijacked, how bad would it be? |
 | [`kwangmyong`](https://github.com/kanywst/kwangmyong) | Find your own identity leaking from git repositories and GitHub |
-| [`onyou`](https://github.com/kanywst/onyou) | Shows which spec-driven work (AI-DLC, OpenSpec, Spec Kit) is waiting for you |
+| [`specstatus`](https://github.com/kanywst/specstatus) | Lists the AI coding specs (AI-DLC, OpenSpec, Spec Kit) waiting for your answer or approval |
 | [`prpr`](https://github.com/kanywst/prpr) | Terminal dashboard for the open GitHub pull requests you can see |
 | [`sweep`](https://github.com/kanywst/sweep) | **Deprecated** (2026-11-04, repository archived). Still installs, gets no updates. Find the dev servers you left running and sweep them away |
 | [`rapg`](https://github.com/kanywst/rapg) | **Disabled** (repository archived on 2026-11-08). Can no longer be installed; existing installs keep working but get no updates |
